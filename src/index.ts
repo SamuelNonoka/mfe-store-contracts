@@ -1,5 +1,7 @@
 import { CartStoreImpl } from "./CartStore";
-import { CartState, ICartStore } from "./Contract.types";
+import type { CartState, ICartStore } from "./Contract.types";
+
+export type * from "./Contract.types";
 
 // contrato que todo remote implementa
 export type MountProps = { store: ICartStore };
